@@ -1,0 +1,25 @@
+.venv/
+AI_models/outputs/*.pt
+__pycache__/
+*.log
+
+# Environment variables - KHÔNG commit API keys!
+.env
+backend/.env
+*.env
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,52 @@
+streamlit>=1.30.0
+transformers>=4.40.0
+torch>=2.2.0
+scikit-learn>=1.4.0
+pandas>=2.2.0
+numpy>=1.26.0
+emoji>=2.10.0
+joblib>=1.4.0
+plotly>=5.20.0
+langdetect>=1.0.9
+yagmail>=0.15.0
+fastapi>=0.95.0
+uvicorn[standard]>=0.21.0
+python-dotenv>=1.0.0
+accelerate>=0.20.3
+
+# Database & background worker
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.6  # For PostgreSQL (optional)
+pyodbc>=4.0.39  # For SQL Server
+alembic>=1.10.0
+redis>=4.5.0
+rq>=1.11.0
+passlib[bcrypt]>=1.7.4
+python-jose[cryptography]>=3.3.0
+
+# Embeddings / RAG (optional heavy deps)
+sentence-transformers>=2.2.2
+# faiss-cpu (optional - install on Linux x86_64 if needed)
+# faiss-cpu
+
+# Advanced AI models
+keybert>=0.8.0
+bertopic>=0.15.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+playwright>=1.40.0  # For browser automation to bypass Shopee bot detection
+
+# bitsandbytes is optional; required only if you enable 8-bit quantization on CUDA
+# bitsandbytes
+
+# Chatbot API providers (optional - install as needed)
+openai>=1.0.0  # For OpenAI GPT API
+google-generativeai>=0.3.0  # For Google Gemini API
+
+# Export & Reporting (optional)
+openpyxl>=3.1.0  # For Excel export
+reportlab>=4.0.0  # For PDF export
+
+# Monitoring & Observability
+psutil>=5.9.0  # System and process utilities for health checks
+prometheus-client>=0.18.0  # Prometheus metrics (already used, but explicit)
